@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Wpr.Lab09.RogueScreen/1.0.0": {
+        "runtime": {
+          "Wpr.Lab09.RogueScreen.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Wpr.Lab09.RogueScreen/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
